@@ -14,7 +14,7 @@ When you're done, pull main branch locally
 git pull origin main
 ```
 
-Resolve conflicts if needed, commit then push to remote
+Resolve conflicts if needed, stage and commit, then push to remote
 ```sh
 git add *
 git commit -m "your message"
