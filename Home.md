@@ -4,4 +4,4 @@ Welcome to the Monopoly wiki!
 
 2. <a href='https://github.com/Flo-Slv/Monopoly/wiki/Git-process'>Git process</a>
 
-3. Top level pages
+3. <a href='https://github.com/Flo-Slv/Monopoly/wiki/Top-level-pages'>Top level pages</a>
