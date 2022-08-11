@@ -3,9 +3,10 @@ Locally, create a new branch
 git checkout -b test-branch
 ```
 
-Do your stuff then stage
+Do your stuff then stage and commit
 ```sh
 git add *
+git commit -m "your message"
 ```
 
 When you're done, pull main branch locally
